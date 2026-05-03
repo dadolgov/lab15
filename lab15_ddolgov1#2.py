@@ -4,7 +4,9 @@ May 3rd 2026
     """
 import matplotlib.pyplot as plt
 
-values=[i for i in range(1,6)]
-print(values)
-cubes=[i**3 for i in values]
-print(cubes)
+values=[1,2,3,4,5]
+cubes=[1,8,27,64,125]
+
+plt.plot(values, cubes)
+plt.show()
+
