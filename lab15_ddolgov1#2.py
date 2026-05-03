@@ -6,7 +6,13 @@ import matplotlib.pyplot as plt
 
 values=[1,2,3,4,5]
 cubes=[1,8,27,64,125]
-
+#plotting first cubes and saving the picture
 plt.plot(values, cubes)
-plt.show()
+plt.title("First 5 Cubes")
+plt.xlabel("Values")
+plt.ylabel("Cubes")
+plt.savefig("cubes_5.png")
+
+
+
 
